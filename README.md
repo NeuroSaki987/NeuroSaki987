@@ -2,7 +2,7 @@
 
 # Neuro Saki
 ---
-[![投喂 猫猫](https://img.shields.io/badge/投喂猫猫喵-FF6B81?style=for-the-badge&logo=heart&logoColor=white)](https://afdian.com/a/NeuroSaki987)
+[![投喂 猫猫](https://img.shields.io/badge/投喂猫猫♥-FF6B81?style=for-the-badge&logo=heart&logoColor=white)](https://afdian.com/a/NeuroSaki987)
 
 <img height="165" src="https://github-readme-stats-extended.vercel.app/api/?username=NeuroSaki987&show_icons=true&include_all_commits=true&count_private=true&theme=vue-dark&hide_border=true" />
 <a href="https://ghfind.com/u/neurosaki987?ref=badge">
